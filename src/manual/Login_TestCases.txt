@@ -1,0 +1,21 @@
+Test Case 1: Valid Login
+Steps:
+1. Open browser
+2. Navigate to login page
+3. Enter valid username and password
+4. Click login
+
+Expected Result:
+User should login successfully
+
+---------------------------------
+
+Test Case 2: Invalid Login
+Steps:
+1. Open browser
+2. Navigate to login page
+3. Enter invalid username or password
+4. Click login
+
+Expected Result:
+Error message should be displayed
